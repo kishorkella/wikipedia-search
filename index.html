@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wikipw+edia-search</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+ 
+</head>
+<body>
+    <div class="main-container">
+        <div class="text-center wiki-search">
+            <h2>WIKI-SEARCH</h2>
+            <img class="wiki-logo" src="https://www.bing.com/images/search?view=detailV2&ccid=np0NM2fC&id=08D613945EB5A8EA84F0D5E2F0FD8AA25CE62DE5&thid=OIP.np0NM2fCvqQPe-HunOef5wAAAA&mediaurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcb%2FWikipedia_Logo_Halftone_Effect.jpg%2F220px-Wikipedia_Logo_Halftone_Effect.jpg&exph=201&expw=220&q=Wiki+Logo.png&simid=608048197842575259&form=IRPRST&ck=D8891FF72C45527CA36F1E43C084F667&selectedindex=5&itb=1&cw=1334&ch=666&ajaxhist=0&ajaxserp=0&pivotparams=insightsToken%3Dccid_%252Fn7eM6oS*cp_071D230DA4CDC81EA57C996F35DC39B0*mid_881D5F951067C430C78DB8BBD34A12FAE344504D*simid_608040720286839192*thid_OIP.!_n7eM6oSBELNdDQwrYxMlgHaHa&vt=0&sim=11&iss=VSI&ajaxhist=0&ajaxserp=0" alt="Wikipedia Logo"/>
+            <br>
+            <input type="search" class="searchTab text-center" id="searchInput" placeholder="Search or type URL">
+        </div>
+
+        <div class="d-none" id="spinner">
+            <div class="d-flex justify-content-center">
+              <div class="spinner-border" role="status">
+                <span class="sr-only">Loading...</span>
+              </div>
+            </div>
+        </div>
+
+        <div class="searchResults" id="searchResults">
+            
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
